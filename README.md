@@ -54,7 +54,7 @@ There are only 76 bad loans, so all results are uncertain by a few points.
 The model performs better than credit models usually do on real data. Several patterns above suggest the dataset was partly generated, so real-world performance would likely be lower.
 The costs used to choose the threshold are assumptions, not the bank's real figures.
 How to run
-Download the dataset (PKDD'99 Discovery Challenge financial data, also called the Berka dataset) from Kaggle: ADD-KAGGLE-LINK-HERE
+Download the dataset (PKDD'99 Discovery Challenge financial data, also called the Berka dataset) from Kaggle.
 Put the 8 CSV files (account, card, client, disp, district, loan, order, trans) in data/raw/. The data isn't included here because trans.csv is too large for GitHub.
 Set up the environment (macOS or Linux):
 bash
